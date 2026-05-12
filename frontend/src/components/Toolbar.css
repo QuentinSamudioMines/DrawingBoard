@@ -1,0 +1,73 @@
+.toolbar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: #334155;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  z-index: 100;
+  min-width: 200px;
+}
+
+.toolbar-section {
+  margin-bottom: 16px;
+}
+
+.toolbar-section:last-child {
+  margin-bottom: 0;
+}
+
+.toolbar-title {
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.tool-button {
+  background: #475569;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tool-button:hover {
+  background: #64748b;
+  transform: translateY(-1px);
+}
+
+.tool-button.active {
+  background: #3b82f6;
+  color: white;
+}
+
+.tool-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tool-button:disabled:hover {
+  transform: none;
+  background: #475569;
+}
+
+.info-text {
+  color: #e2e8f0;
+  font-size: 14px;
+  line-height: 1.4;
+}

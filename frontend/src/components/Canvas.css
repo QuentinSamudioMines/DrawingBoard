@@ -1,0 +1,46 @@
+.drawing-canvas {
+  display: block;
+  background-color: transparent;
+  cursor: crosshair;
+}
+
+.drawing-canvas.select-mode {
+  cursor: default;
+}
+
+.drawing-canvas.panning {
+  cursor: grab;
+}
+
+.drawing-canvas.panning:active {
+  cursor: grabbing;
+}
+
+.canvas-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.text-input-overlay {
+  position: absolute;
+  z-index: 1000;
+}
+
+.text-input {
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  outline: none;
+  min-width: 100px;
+}
+
+.text-input:focus {
+  border-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1);
+}
